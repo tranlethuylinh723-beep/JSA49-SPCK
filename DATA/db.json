@@ -1,0 +1,61 @@
+{
+    "accounts": [
+      {
+        "id": "001",
+        "username": "admin",
+        "password": "123456",
+        "role": "admin",
+        "email": "admin@gmail.com"
+      },
+      {
+        "id": "002",
+        "username": "nguyenvana",
+        "password": "123456",
+        "role": "user",
+        "email": "nguyenvana@gmail.com"
+      }
+    ],
+    "products": [
+      {
+        "id": "p001",
+        "img": "https://i.imgur.com/Choco1.jpg",
+        "name": "Dark Chocolate 70%",
+        "price": 120000,
+        "status": "available",
+        "type": "dark",
+        "ingredients": "Cocoa mass, cocoa butter, sugar",
+        "description": "Chocolate đen 70% cacao, vị đắng nhẹ, ít đường, phù hợp người ăn kiêng."
+      },
+      {
+        "id": "p002",
+        "img": "https://i.imgur.com/Choco2.jpg",
+        "name": "Milk Chocolate Almond",
+        "price": 150000,
+        "status": "available",
+        "type": "milk",
+        "ingredients": "Milk powder, cocoa butter, sugar, almonds",
+        "description": "Chocolate sữa kết hợp hạnh nhân giòn, vị béo ngọt dễ ăn."
+      },
+      {
+        "id": "p003",
+        "img": "https://i.imgur.com/Choco3.jpg",
+        "name": "White Chocolate Strawberry",
+        "price": 135000,
+        "status": "out_of_stock",
+        "type": "white",
+        "ingredients": "Cocoa butter, milk powder, sugar, strawberry flavor",
+        "description": "Chocolate trắng hương dâu, vị ngọt dịu, thích hợp làm quà tặng."
+      },
+      {
+        "id": "p004",
+        "img": "https://i.imgur.com/Choco4.jpg",
+        "name": "Chocolate Gift Box",
+        "price": 320000,
+        "status": "available",
+        "type": "gift",
+        "ingredients": "Dark chocolate, milk chocolate, white chocolate",
+        "description": "Hộp chocolate cao cấp gồm nhiều loại, thích hợp làm quà tặng."
+      }
+    ]
+  }
+  

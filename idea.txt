@@ -1,0 +1,74 @@
+CHOCOLATEY (Shop bán chocolate)
+I. Các trang:
+- Trang chủ (Home)
+    + Tên cửa hàng
+    + Sản phẩm
+    + Nút xem thêm
+
+- Trang sản phẩm (Products)
+    + Danh sách chocolate
+    + Mỗi sản phẩm
+        - Hình ảnh
+        - Tên
+        - Giá
+        - Nút mua/ thêm vào giỏ
+
+- Trang chi tiết sản phẩm
+    + Nhiều ảnh và lớn hơn
+    + Đánh giá/ mô tả về vị, thành phần
+    + Giá
+    + Chọn số lượng
+    + Nút mua/ thêm vào giỏ
+
+- Trang giỏ hàng
+    + Danh sách sản phẩm đã Chọn
+    + Tăng/ giảm số lượng
+    + Xóa khỏi giỏ hàng
+    + Tổng tiền
+    + Nút đặt hàng
+
+- Trang liên hệ/ giới thiệu
+    + Giới thiệu về chocolate/cửa hàng
+    + Thông tin liên hệ
+    + Địa chỉ
+
+II. Màu chủ đạo
+
+Nâu đậm (#4E342E) – màu chocolate
+
+Trắng kem (#FFF8E1) – nền
+
+Be / nâu nhạt (#D7CCC8) – khung sản phẩm
+
+Đỏ rượu (#8D2F2F) – nút “Mua ngay”
+
+Chữ:
+    + Chính: nâu đậm
+    + Phụ: xám đậm
+
+III. Bố cục
+1. Header (Đầu trang)
+- Tên bên trái
+- Menu bên phải
+    Trang chủ | Sản phẩm | Giỏ hàng | Liên hệ
+
+2. Body (Nội dung chính)
+- Dạng lưới (grid) 2-4 sản phẩm/hảng
+- Mỗi sản phẩm một card
+    Ảnh trên
+
+    Tên + giá dưới
+
+    Nút mua
+
+3. Footer (Chân trang)
+- Tên cửa hàng
+- Bản quyền
+- Liên kết mạng xã hội
+
+4. Phong cách giao diện
+- Đơn giản, dễ dùng
+- Bo góc nhẹ mỗi khung sản phẩm
+- Không nhiều màu
+- Phù hợp bán quà tặng
+
