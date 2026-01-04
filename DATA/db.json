@@ -1,61 +1,162 @@
 {
-    "accounts": [
-      {
-        "id": "001",
-        "username": "admin",
-        "password": "123456",
-        "role": "admin",
-        "email": "admin@gmail.com"
-      },
-      {
-        "id": "002",
-        "username": "nguyenvana",
-        "password": "123456",
-        "role": "user",
-        "email": "nguyenvana@gmail.com"
-      }
-    ],
-    "products": [
-      {
-        "id": "p001",
-        "img": "https://i.imgur.com/Choco1.jpg",
-        "name": "Dark Chocolate 70%",
-        "price": 120000,
-        "status": "available",
-        "type": "dark",
-        "ingredients": "Cocoa mass, cocoa butter, sugar",
-        "description": "Chocolate đen 70% cacao, vị đắng nhẹ, ít đường, phù hợp người ăn kiêng."
-      },
-      {
-        "id": "p002",
-        "img": "https://i.imgur.com/Choco2.jpg",
-        "name": "Milk Chocolate Almond",
-        "price": 150000,
-        "status": "available",
-        "type": "milk",
-        "ingredients": "Milk powder, cocoa butter, sugar, almonds",
-        "description": "Chocolate sữa kết hợp hạnh nhân giòn, vị béo ngọt dễ ăn."
-      },
-      {
-        "id": "p003",
-        "img": "https://i.imgur.com/Choco3.jpg",
-        "name": "White Chocolate Strawberry",
-        "price": 135000,
-        "status": "out_of_stock",
-        "type": "white",
-        "ingredients": "Cocoa butter, milk powder, sugar, strawberry flavor",
-        "description": "Chocolate trắng hương dâu, vị ngọt dịu, thích hợp làm quà tặng."
-      },
-      {
-        "id": "p004",
-        "img": "https://i.imgur.com/Choco4.jpg",
-        "name": "Chocolate Gift Box",
-        "price": 320000,
-        "status": "available",
-        "type": "gift",
-        "ingredients": "Dark chocolate, milk chocolate, white chocolate",
-        "description": "Hộp chocolate cao cấp gồm nhiều loại, thích hợp làm quà tặng."
-      }
-    ]
+  "accounts": [
+    {
+      "id": "001",
+      "username": "admin",
+      "password": "123456",
+      "role": "admin",
+      "email": "admin@gmail.com"
+    },
+    {
+      "id": "002",
+      "username": "nguyenvana",
+      "password": "123456",
+      "role": "user",
+      "email": "nguyenvana@gmail.com"
+    },
+    {
+      "id": "6595",
+      "username": "tlinh",
+      "email": "linh@1",
+      "password": "123456",
+      "role": "user"
+    },
+    {
+      "id": "ad9e",
+      "username": "tlinh1",
+      "email": "linhlinh@linh",
+      "password": "1289",
+      "role": "user"
+    },
+    {
+      "id": "8436",
+      "username": "tlinh2",
+      "email": "123@linh",
+      "password": "1234",
+      "role": "user"
+    },
+    {
+      "id": "c03b",
+      "username": "linh1",
+      "email": "gmail@hihi.com",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "0769",
+      "username": "hihihihi",
+      "email": "hihqi@hihi.com",
+      "password": "hihi",
+      "role": "user"
+    },
+    {
+      "id": "d1d3",
+      "username": "nguyenvanb",
+      "email": "example@mindx.com",
+      "password": "12345678",
+      "role": "user"
+    }
+  ],
+  "products": [
+  {
+    "id": "p001",
+    "img": "https://www.chocolate.lindt.com/media/catalog/product/e/c/ecuador_1.png?quality=80&fit=bounds&height=700&width=700&canvas=700:700",
+    "name": "Lindt Excellence ECUADOR 75% Cocoa Chocolate Bar 100g",
+    "price": 195000,
+    "status": "available",
+    "type": "dark",
+    "ingredients": "Cacao mass, Bơ cacao, Đường mía, Vani",
+    "description": "Chocolate đen 75% cacao, vị thanh thoát, hậu vị đậm đà."
+  },
+  {
+    "id": "p002",
+    "img": "https://www.ghirardelli.com/media/catalog/product/4/9/4993a77eaa2760d02fee612dbdd319d802fec7faf1d6c6debba01ff944139816.jpeg?quality=80&fit=bounds&height=&width=&canvas=:",
+    "name": "Intense Dark 86% Cacao Dark Chocolate Bar",
+    "price": 104000,
+    "status": "available",
+    "type": "dark",
+    "ingredients": "Cacao nguyên chất 85%, Bơ cacao, đường mía",
+    "description": "Chocolate đen 86% cacao, vị đậm và có chiều sâu, ít đường."
+  },
+  {
+    "id": "p003",
+    "img": "https://images.unsplash.com/photo-1549007994-cb92caebd54b?w=400",
+    "name": "Minty Dark",
+    "price": 130000,
+    "status": "available",
+    "type": "dark",
+    "ingredients": "Socola đen, Tinh dầu bạc hà, Lá bạc hà khô",
+    "description": "Chocolate đen kết hợp bạc hà, vị mát lạnh dễ chịu."
+  },
+  {
+    "id": "p004",
+    "img": "https://images.unsplash.com/photo-1548907040-4baa42d10919?w=400",
+    "name": "Orange Peel Dark",
+    "price": 140000,
+    "status": "available",
+    "type": "dark",
+    "ingredients": "Socola đen 70%, Vỏ cam sấy dẻo, Mật ong",
+    "description": "Chocolate đen 70% hòa quyện hương cam tự nhiên."
+  },
+  {
+    "id": "p005",
+    "img": "https://images.unsplash.com/photo-1582176604445-21b173c3fe75?w=400",
+    "name": "Swiss Milk",
+    "price": 100000,
+    "status": "available",
+    "type": "milk",
+    "ingredients": "Sữa bột nguyên kem, Bơ cacao, Đường, Hương vani",
+    "description": "Chocolate sữa phong cách Thụy Sĩ, béo mịn, dễ ăn."
+  },
+  {
+    "id": "p006",
+    "img": "https://images.unsplash.com/photo-1542843137-8791a50c4801?w=400",
+    "name": "Hazelnut Milk",
+    "price": 140000,
+    "status": "available",
+    "type": "milk",
+    "ingredients": "Socola sữa, Hạt dẻ nướng, Muối biển",
+    "description": "Chocolate sữa kết hợp hạt dẻ nướng giòn thơm."
+  },
+  {
+    "id": "p007",
+    "img": "https://images.unsplash.com/photo-1542843137-8791a50c4801?w=400",
+    "name": "Pistachio Dream",
+    "price": 190000,
+    "status": "available",
+    "type": "nuts",
+    "ingredients": "Nhân hạt dẻ cười, Socola trắng, Muối hồng Himalaya",
+    "description": "Chocolate trắng hạt dẻ cười, béo ngậy và sang trọng."
+  },
+  {
+    "id": "p008",
+    "img": "https://images.unsplash.com/photo-1604514813560-1e4f5726db65?w=400",
+    "name": "Ruby Rose",
+    "price": 220000,
+    "status": "available",
+    "type": "specialty",
+    "ingredients": "Hạt cacao Ruby, Cánh hoa hồng khô, Axit Citric tự nhiên",
+    "description": "Chocolate ruby độc đáo, vị chua nhẹ, hương hoa hồng."
+  },
+  {
+    "id": "p009",
+    "img": "https://images.unsplash.com/photo-1582176604445-21b173c3fe75?w=400",
+    "name": "Matcha Truffle",
+    "price": 180000,
+    "status": "available",
+    "type": "specialty",
+    "ingredients": "Bột Matcha Nhật Bản, Kem tươi, Socola trắng",
+    "description": "Truffle matcha Nhật, vị trà xanh thanh mát."
+  },
+  {
+    "id": "p010",
+    "img": "https://images.unsplash.com/photo-1604514813560-1e4f5726db65?w=400",
+    "name": "Gold Leaf Luxury",
+    "price": 500000,
+    "status": "available",
+    "type": "specialty",
+    "ingredients": "Socola đen 90%, Vàng lá 24K thực phẩm, Rượu Truffle",
+    "description": "Chocolate cao cấp phủ vàng 24K, sang trọng bậc nhất."
   }
-  
+  ]
+}
